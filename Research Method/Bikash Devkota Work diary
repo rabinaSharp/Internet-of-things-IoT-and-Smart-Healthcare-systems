@@ -1,1 +1,39 @@
-this is my work diary
+this is my work diary Bikash
+In Section 4.3, I reviewed authentication and encryption. Authentication is important because it decides which users and devices are allowed to access the healthcare system. 
+The literature review shows three main authentication approaches: lightweight mutual authentication, physically unclonable functions (PUFs), and three-party authentication 
+schemes.
+
+In Section 4.4, I reviewed blockchain, AI, and federated learning. Blockchain is suggested as a way to improve data integrity and auditability in healthcare.
+It can create tamper-resistant records and help track who accessed or changed patient data. I used the General Data Protection Regulation (GDPR) to define privacy 
+requirements for blockchain-based healthcare systems.
+
+Ghadi et al. reviewed 205 studies and found that blockchain can be used for smart-contract consent and tamper-proof medical records. However, blockchain has some problems,
+including high storage requirements, latency, scalability issues, and energy consumption. Because of these problems, blockchain is more suitable for cloud servers or 
+high-capacity edge devices than for small battery-powered medical sensors.
+
+I also reviewed AI-based intrusion detection systems (IDS). These systems monitor network activity and device behaviour to detect possible cyberattacks. 
+According to Doménech et al. , 84% of the 81 behaviour-based IDS studies used AI. Naghib et al. found that Random Forest was one of the most commonly used methods, 
+along with the WUSTL-EHMS-2020 dataset.
+
+However, AI-based intrusion detection has limitations. There are not enough IoMT-specific datasets, and many studies do not explain their datasets clearly.
+Also, because different studies use different datasets and settings, their accuracy results cannot be compared directly.
+
+Finally, I reviewed federated learning. Federated learning allows AI models to be trained without sending raw patient data to a central server. 
+The data stays on the local device, and only model updates are shared. This can help protect patient privacy. However, Pinto et al. explain that federated learning is
+not completely private. It can still be attacked through poisoning attacks, evasion attacks, and membership-inference attacks. Communication overhead can also 
+increase when more devices or hospitals participate.
+
+## What I Learned
+1. Authentication and encryption are important for protecting IoMT systems.
+
+2. Lightweight security is needed for medical sensors with limited power and memory.
+
+3. Encryption protects patient data during transmission and storage.
+
+4. Blockchain can improve data integrity and auditability but may not be suitable for small medical devices.
+
+5. AI can help detect cyberattacks through intrusion detection systems.
+
+6. Federated learning can protect privacy, but it still has security risks.
+
+7. Many security solutions need more real-world testing before they can be used in hospitals
