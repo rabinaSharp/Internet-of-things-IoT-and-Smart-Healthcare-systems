@@ -1,0 +1,10 @@
+While the IoT allows the continuous, remote, data-driven health care system, it also opens the door to attacks on patient data, devices, and clinical 
+services for confidentiality, integrity, availability and safety. The literature reviewed shows that there are the following aforementioned mechanisms
+on which cybersecurity is applied to smart healthcare; authentication and access control to ensure that the device and/or user is who they say they are,
+encryption to ensure that the data is protected, intrusion detection to ensure attacks are detected, privacy-preserving technologies such as federated 
+learning and blockchain, and risk-based management through standards.
+Nonetheless, each mechanism has its limitations. Light protocols can be untested, AI detectors trained on unrepresentative data sets, new attack 
+surfaces with federated learning and blockchain scaling issues. Most solutions are also untested in real world.
+The review therefore suggests that successful health care cybersecurity is more about a combination of technology solutions than any single 
+technology, and that a combination of layered, multi-layered and patient-centred designs, tested in realistic health care environments and 
+connected to regulatory requirements is more likely to be effective.
