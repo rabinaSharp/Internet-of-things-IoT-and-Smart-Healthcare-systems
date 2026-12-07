@@ -1,0 +1,15 @@
+Considerations
+
+With cloud to edge processing, new privacy risks emerge. Alzu'bi et al [15] claim that more complex, effective and sustainable privacy
+research in healthcare is still in need and that current approaches are limited. In a systematic review of 72 studies [16] Shahrour et al. concluded 
+that the most prevalent architecture design and cryptography, hybrid fog–edge architectures are a rising trend, and that AI and privacy studies have 
+surged since 2021.
+
+There is a trade-off between privacy and the usability of data in healthcare. Yemata et al. [28] list 14 factors and 39 features that influence the 
+privacy/data utility trade-off. This presents perfect ethical dilemma, while confidentiality could get strictly adhered to, could delay clinician 
+access in very emergency situation that could arise. However, as Makina et al. [17] point out, there are ethical and regulatory considerations 
+throughout the data lifecycle, from creation to destruction.
+
+Standards put these principles into action. NIST SP 800-213 and SP 800-213A specifies the device cybersecurity requirements and a list of technical
+and non-technical capabilities [12, 29]. Digital health systems require a maturity assessment by WHO/Europe [13] and FDA expects the manufacturers 
+to conduct cybersecurity risk assessment and threat modelling [14]. 
