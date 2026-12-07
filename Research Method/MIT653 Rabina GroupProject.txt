@@ -1,1 +1,124 @@
-Hello sir,  This is our first project file inside Research Method
+Hello sir,  This is my first project file inside Research Method
+# My Individual Contribution
+
+My individual contribution to this group literature review includes Sections 1 to 3.5.
+
+## 1. Introduction and Background
+
+I wrote the introduction and background section, which explains:
+
+- The basic concept of the Internet of Things (IoT).
+- The use of IoT in healthcare, known as the Internet of Medical Things (IoMT).
+- The components of IoMT, including wearable sensors, implantable devices, personal gateways, medical servers, and cloud platforms.
+- Applications of smart healthcare, including remote patient monitoring, wearable vital-sign monitoring, connected hospital equipment, and electronic health records.
+- The importance of cybersecurity in protecting patient privacy, data integrity, system availability, and patient safety.
+
+## 2. Purpose and Aims of the Literature Review
+
+I developed the purpose and aims of the literature review.
+
+The review aims to critically analyse current research on cybersecurity mechanisms for IoT-based smart healthcare systems.
+
+The main objectives are:
+
+- To review the structure and use of IoT in smart healthcare.
+- To identify the main threats and vulnerabilities of IoMT systems.
+- To assess how devices and patient information are protected.
+- To discuss emerging approaches, including blockchain, AI, and federated learning.
+- To identify limitations in existing research and future research directions.
+
+## 3. Literature Review Process
+
+### 3.1 Search Strategy
+
+I developed the search strategy used to identify relevant literature.
+
+The following databases were searched:
+
+- IEEE Xplore
+- ScienceDirect
+- SpringerLink
+- PubMed
+- Wiley Online Library
+- Google Scholar
+
+The search strings included:
+
+- “Internet of Medical Things” AND cybersecurity
+- “IoMT” AND authentication AND encryption
+- “IoMT” AND blockchain AND privacy
+- “Healthcare IoT” AND intrusion detection
+- “Smart healthcare” AND cloud AND edge security
+
+Forward citation searching was also used to identify additional relevant studies.
+
+### 3.2 Inclusion and Exclusion Criteria
+
+I developed the inclusion and exclusion criteria.
+
+Studies were included if they were:
+
+- Peer-reviewed.
+- Published mainly between 2019 and 2026.
+- Directly related to security or privacy in IoT-based healthcare.
+- Clearly described objectives, methods, techniques, and results.
+
+Studies were excluded if they were:
+
+- General IoT studies not related to healthcare.
+- Duplicate publications.
+- Non-academic web sources.
+- Papers that mentioned security but did not analyse it.
+
+Official standards and regulatory guidance were retained as a separate category.
+
+### 3.3 Screening, Verification and Synthesis
+
+I contributed to the screening, verification, and synthesis process.
+
+Titles and abstracts were screened first, followed by full-text review where available. Each source was checked using publisher information, journal records, author details, and publication year.
+
+The final evidence base consists of 25 peer-reviewed studies and 4 standards or regulatory documents.
+
+Information from each study was recorded in a review matrix, including:
+
+- Objectives
+- Methodology
+- Findings
+- Strengths
+- Weaknesses
+- Relevance
+
+The sources were then coded into themes for the concept matrix and literature map.
+
+### 3.4 Research Papers Reviewed by Each Team Member
+
+I helped organise the allocation of research papers among team members.
+
+Each team member critically reviewed three research papers in depth.
+
+| Team member | Research papers reviewed in depth | Theme |
+|---|---|---|
+| Member 1 | Sun et al. [1]; Papaioannou et al. [4]; Yaacoub et al. [5] | Architecture and threats |
+| Member 2 | Masud et al. [19]; Das et al. [20]; Wang et al. [21] | Authentication and encryption |
+| Member 3 | Qi et al. [22]; Ghadi et al. [23]; Pinto et al. [27] | Blockchain and privacy-preserving AI |
+| Member 4 | Doménech et al. [6]; Naghib et al. [25]; Shahrour et al. [16] | Intrusion detection and cloud/edge security |
+
+### 3.5 Concept Matrix and Literature Map
+
+I contributed to the development of the concept matrix and literature map.
+
+The concept matrix identifies the main themes covered by each source:
+
+- Architecture
+- Threats
+- Authentication and cryptography
+- Privacy
+- AI and intrusion detection
+- Blockchain
+- Cloud and edge computing
+- Standards and regulation
+
+The literature map shows the relationship between the research themes and the reviewed sources.
+
+The concept matrix shows that authentication and threats are addressed in the largest number of studies, while standards, edge security, and patient-safety outcomes are addressed in fewer studies.
