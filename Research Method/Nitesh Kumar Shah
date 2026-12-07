@@ -1,1 +1,13 @@
-This is my work diary
+3.5 Concept Matrix & Literature Map**
+i Showed how the 29 sources map onto key IoMT security topics, making it easy to spot where research is heavy (authentication and threats) versus under-researched (edge security, standards, and clinical safety).
+i  Highlighted key trade-offs—such as keeping device security lightweight without weakening protection, and aligning technical controls with compliance rules.
+
+
+.1 IoT Architecture & Applications**
+i  Explained how healthcare IoT has evolved from a basic sensor-gateway-server setup to include edge/fog processing closer to the patient to cut delay.
+i Showed that each layer faces different limits and needs tailored protection across both the device and the full data lifecycle.
+
+
+4.2 Cybersecurity Threats & Vulnerabilities**
+i Grouped risks into data/network attacks (eavesdropping, tampering, replay, DoS), physical/device attacks (theft, reprogramming, battery drain), and human/governance issues (staff training and data ethics).
+i Pointed out that many reviews lack real-world hospital testing or clear links to **patient safety**, even though bad data or offline devices can directly harm patients.This is my work diary
