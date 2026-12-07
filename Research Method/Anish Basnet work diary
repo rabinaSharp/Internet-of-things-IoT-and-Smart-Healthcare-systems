@@ -1,1 +1,42 @@
-this is my work diary
+4.5 Cloud and Edge Computing, Data Privacy and Ethical Considerations
+With cloud to edge processing, new privacy risks emerge. Alzu'bi et al [15] claim that more complex, effective and sustainable privacy research 
+in healthcare is still in need and that current approaches are limited. In a systematic review of 72 studies [16] Shahrour et al. concluded 
+that the most prevalent architecture design and cryptography, hybrid fog–edge architectures are a rising trend, and that AI and privacy 
+studies have surged since 2021.
+There is a trade-off between privacy and the usability of data in healthcare. Yemata et al. [28] list 14 factors and 39 features that influence 
+the privacy/data utility trade-off. This presents perfect ethical dilemma, while confidentiality could get strictly adhered to, could delay 
+clinician access in very emergency situation that could arise. However, as Makina et al. [17] point out, there are ethical and regulatory 
+considerations throughout the data lifecycle, from creation to destruction.
+Standards put these principles into action. NIST SP 800-213 and SP 800-213A specifies the device cybersecurity requirements and a list of 
+technical and non-technical capabilities [12, 29]. Digital health systems require a maturity assessment by WHO/Europe [13] and FDA expects 
+the manufacturers to conduct cybersecurity risk assessment and threat modelling [14]. 
+
+4.6 Research Gaps and Future Research Directions
+The following six gaps are evident based on reading all the literature (Table 3). Most important, there is not much real-world testing: The team
+at Rexline and Anita reviewed the papers of the studies they looked at, and almost 75% of those studies were simulation or theory, while only 
+about 9% of the studies reported performance metrics such as latency or overhead. This vulnerability also affects the level of trust in 
+lightweight protocols and AI detectors.
+TABLE 3.  Research gaps identified and supporting evidence
+Research gap	What the literature shows	Key sources
+1. Limited device resources	Battery, memory and processing limits restrict cryptography; lightweight schemes can trade away security.	[1], [10], [19], [20]
+2. Patient data privacy	Privacy must be balanced against clinical data utility and emergency access.	[15], [17], [28]
+3. Limited real-world testing	Most schemes validated by simulation or formal tools, few report performance metrics as well.	[9], [16], [21]
+4. AI detection limitations	Scarce IoMT-specific datasets and non-comparable accuracies; FL adds new attacks.	[6], [25], [27]
+5. Blockchain scalability	Throughput, latency, storage and energy costs limit deployment on devices.	[9], [22], [23]
+6. Interoperability and standardisation	Diverse protocols; research rarely maps controls to NIST, WHO or FDA frameworks.	[2], [14], [29]
+
+Therefore, future work requires the development of lightweight cryptography that can be applied in IoMT environments with reduced energy 
+consumption, testing of energy efficient protocols in real devices and clinical environments, the creation of representative IoMT datasets,
+the development of effective protection of the federated learning from poisoning and inference attacks, and the design of a cross layer 
+security framework based on recognised protocols and standards [9, 16]. 
+
+5. Conclusions
+While the IoT allows the continuous, remote, data-driven health care system, it also opens the door to attacks on patient data, devices, and 
+clinical services for confidentiality, integrity, availability and safety. The literature reviewed shows that there are the following 
+aforementioned mechanisms on which cybersecurity is applied to smart healthcare; authentication and access control to ensure that the device 
+and/or user is who they say they are, encryption to ensure that the data is protected, intrusion detection to ensure attacks are detected, privacy-preserving technologies such as federated learning and blockchain, and risk-based management through standards.
+Nonetheless, each mechanism has its limitations. Light protocols can be untested, AI detectors trained on unrepresentative data sets, 
+new attack surfaces with federated learning and blockchain scaling issues. Most solutions are also untested in real world.
+The review therefore suggests that successful health care cybersecurity is more about a combination of technology solutions than any 
+single technology, and that a combination of layered, multi-layered and patient-centred designs, tested in realistic health care environments 
+and connected to regulatory requirements is more likely to be effective.
